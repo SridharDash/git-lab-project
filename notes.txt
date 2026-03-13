@@ -1,0 +1,2 @@
+This is a Git lab practice project.
+Learning Git branches and merge.
